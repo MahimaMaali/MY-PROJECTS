@@ -1,0 +1,10 @@
+streamlit
+sentence-transformers
+scikit-learn
+torch
+numpy
+pymupdf
+pytesseract
+opencv-python-headless
+Pillow
+reportlab
